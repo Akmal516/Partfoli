@@ -1,0 +1,113 @@
+/* SECTION */
+.services-section {
+  width: 100%;
+  padding: 80px 0;
+  text-align: center;
+  font-family: "Inter", sans-serif;
+}
+
+/* TOP TAG */
+.services-tag {
+  letter-spacing: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ff5c5c;
+  margin-bottom: 10px;
+}
+
+/* TITLE */
+.services-title {
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #000;
+  margin-bottom: 80px;
+}
+
+.services-title span {
+  font-size: 48px;
+}
+
+/* CARDS WRAPPER */
+.services-cards {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 60px;
+  max-width: 1100px;
+  margin: auto;
+  margin-top: 10px;
+}
+
+/* EACH CARD */
+.service-card {
+  width: 320px;
+  text-align: left;
+}
+
+/* ICONS SMALLER */
+.service-icon {
+  width: 55px;
+  height: 55px;
+  margin-bottom: 20px;
+}
+
+/* CARD TITLE */
+.service-card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+/* DESCRIPTION */
+.service-desc {
+  font-size: 14px;
+  color: #6b6b6b;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* BULLET LIST */
+.service-list {
+  list-style: none;
+  padding: 0;
+}
+
+.service-list li {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  position: relative;
+  padding-left: 18px;
+}
+
+/* Custom bullet */
+.service-list li::before {
+  content: "■";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #000;
+  font-size: 12px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .services-cards {
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+  }
+
+  .service-card {
+    text-align: center;
+  }
+
+  .service-list li {
+    padding-left: 0;
+  }
+
+  .service-list li::before {
+    display: none;
+  }
+}
